@@ -1,0 +1,10 @@
+# Backups e dados pessoais nunca devem ser publicados
+essencia-backup-*.json
+*.backup.json
+backups/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

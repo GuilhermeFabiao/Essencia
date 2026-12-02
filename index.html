@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="noite" data-accent="vinho">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Essência — Meu espaço de evolução</title>
+  <meta name="description" content="Essência — meu espaço de evolução. Cursos, aulas e caderno de estudos." />
+  <meta name="theme-color" content="#0e0b0c" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Essência" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <div id="splash" class="splash" aria-hidden="true">
+    <div class="splash-mark">
+      <svg viewBox="0 0 64 64" class="splash-logo"><use href="#logo" /></svg>
+      <h1 class="splash-title">Essência</h1>
+      <p class="splash-sub">meu espaço de evolução</p>
+    </div>
+  </div>
+
+  <div class="app">
+    <nav class="tabbar" id="tabbar" aria-label="Navegação principal">
+      <div class="rail-brand">
+        <svg viewBox="0 0 64 64" class="rail-logo"><use href="#logo" /></svg>
+        <div>
+          <strong>Essência</strong>
+          <span>meu espaço de evolução</span>
+        </div>
+      </div>
+      <a href="#/inicio" data-tab="inicio" class="tab"><span class="tab-ico" data-icon="home"></span><span class="tab-label">Início</span></a>
+      <a href="#/cursos" data-tab="cursos" class="tab"><span class="tab-ico" data-icon="book"></span><span class="tab-label">Cursos</span></a>
+      <a href="#/caderno" data-tab="caderno" class="tab"><span class="tab-ico" data-icon="feather"></span><span class="tab-label">Caderno</span></a>
+      <a href="#/perfil" data-tab="perfil" class="tab"><span class="tab-ico" data-icon="user"></span><span class="tab-label">Perfil</span></a>
+    </nav>
+    <main id="view" class="view-host" tabindex="-1"></main>
+  </div>
+
+  <div id="overlay-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#E7B48C" />
+        <stop offset="1" stop-color="#A9643F" />
+      </linearGradient>
+      <symbol id="logo" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="30" fill="none" stroke="url(#logoGrad)" stroke-width="1.2" />
+        <path d="M32 12c4 7 9 10 9 18a9 9 0 0 1-18 0c0-8 5-11 9-18Z" fill="none" stroke="url(#logoGrad)" stroke-width="1.4" stroke-linejoin="round" />
+        <path d="M32 26v24M26 44c2 2 4 3 6 3s4-1 6-3" fill="none" stroke="url(#logoGrad)" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
